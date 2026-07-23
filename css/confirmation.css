@@ -1,0 +1,87 @@
+body {
+
+    background: #f4f6fa;
+
+    font-family: Poppins, sans-serif;
+
+}
+
+.recap-container {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 50px auto;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .15);
+
+}
+
+.recap-container h1 {
+
+    text-align: center;
+
+    color: #009245;
+
+    margin-bottom: 40px;
+
+}
+
+.ligne {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 18px;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+.actions {
+
+    margin-top: 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+button {
+
+    padding: 15px 35px;
+
+    border: none;
+
+    cursor: pointer;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+}
+
+#modifier {
+
+    background: #999;
+
+    color: white;
+
+}
+
+#valider {
+
+    background: #009245;
+
+    color: white;
+
+}

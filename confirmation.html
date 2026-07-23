@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirmation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/confirmation.css">
+
+</head>
+
+<body>
+
+    <div class="recap-container">
+
+        <h1>Recensement terminé</h1>
+
+        <div id="confirmation"></div>
+
+        <div class="actions">
+
+            <button onclick="window.print()">
+
+                Imprimer le reçu
+
+            </button>
+
+            <button onclick="window.location='index.html'">
+
+                Retour à l'accueil
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init({
+
+publicKey:"4jQaEMUwkIWfgCkqo"
+
+});
+
+</script>
+
+<script src="js/confirmation.js"></script>
+
+    <script src="js/confirmation.js"></script>
+
+</body>
+
+</html>

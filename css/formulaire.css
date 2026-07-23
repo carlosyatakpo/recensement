@@ -1,0 +1,251 @@
+/*======================================
+    PAGE
+======================================*/
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: "Poppins", sans-serif;
+    /* background: linear-gradient(135deg, #009245, #1b5e20); */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*======================================
+    CONTENEUR
+======================================*/
+
+.container-form {
+
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .25);
+
+}
+
+/*======================================
+    ENTETE
+======================================*/
+
+.header-form {
+
+    background: #009245;
+    color: #fff;
+    text-align: center;
+    padding: 35px;
+
+}
+
+.header-form h1 {
+
+    font-size: 38px;
+    margin-bottom: 10px;
+
+}
+
+.header-form p {
+
+    font-size: 18px;
+
+}
+
+/*======================================
+    BARRE DE PROGRESSION
+======================================*/
+
+.progress {
+
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+
+}
+
+.progress-bar {
+
+    width: 20%;
+    height: 100%;
+    background: #FFD700;
+    transition: .4s;
+
+}
+
+/*======================================
+    ETAPE
+======================================*/
+
+.form-step {
+
+    padding: 40px;
+    display: none;
+
+}
+
+.form-step.active {
+
+    display: block;
+
+}
+
+.form-step h2 {
+
+    text-align: center;
+    color: #009245;
+    margin-bottom: 35px;
+
+}
+
+/*======================================
+    INPUT
+======================================*/
+
+.input-box {
+
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+
+}
+
+.input-box label {
+
+    margin-bottom: 8px;
+    font-weight: 600;
+
+}
+
+.input-box input,
+.input-box select {
+
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: .3s;
+
+}
+
+.input-box input:focus,
+.input-box select:focus {
+
+    border: 1px solid #009245;
+    box-shadow: 0 0 8px rgba(0, 146, 69, .25);
+
+}
+
+/*======================================
+    BOUTONS
+======================================*/
+
+.buttons {
+
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+
+}
+
+button {
+
+    border: none;
+    cursor: pointer;
+    padding: 15px 40px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    transition: .3s;
+
+}
+
+.next {
+
+    background: #009245;
+    color: white;
+
+}
+
+.next:hover {
+
+    background: #006633;
+    transform: translateY(-3px);
+
+}
+
+.prev {
+
+    background: #999;
+    color: white;
+    margin-right: 15px;
+
+}
+
+.prev:hover {
+
+    background: #666;
+
+}
+
+.submit {
+
+    background: #ff9800;
+    color: white;
+
+}
+
+.submit:hover {
+
+    background: #e68900;
+
+}
+
+/*======================================
+    RESPONSIVE
+======================================*/
+
+@media(max-width:768px) {
+
+    .container-form {
+
+        width: 100%;
+
+    }
+
+    .form-step {
+
+        padding: 25px;
+
+    }
+
+    .header-form h1 {
+
+        font-size: 30px;
+
+    }
+
+    button {
+
+        width: 100%;
+
+    }
+
+    .buttons {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+    .prev {
+
+        margin-right: 0;
+
+    }
+
+}

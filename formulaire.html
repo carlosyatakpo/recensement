@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulaire RGPH-4</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/formulaire.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container-form">
+
+        <div class="header-form">
+
+            <h1>RGPH-4</h1>
+
+            <p>Ville de Cotonou</p>
+
+        </div>
+
+        <!-- Barre de progression -->
+
+        <div class="progress">
+
+            <div class="progress-bar"></div>
+
+        </div>
+
+        <!-- Début formulaire -->
+
+        <form id="recensementForm">
+
+            <!-- ETAPE 1 -->
+
+            <div class="form-step active">
+
+                <h2>Informations personnelles</h2>
+
+                <div class="input-box">
+
+                    <label>Nom</label>
+
+                    <input type="text" id="nom" required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Prénom</label>
+
+                    <input type="text" id="prenom" required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Sexe</label>
+
+                    <select id="sexe">
+
+                        <option value="">Choisir</option>
+
+                        <option>Masculin</option>
+
+                        <option>Féminin</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Date de naissance</label>
+
+                    <input type="date" id="naissance">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Téléphone</label>
+
+                    <input type="tel" id="telephone">
+
+                </div>
+
+                <div class="buttons">
+
+                    <button type="button" class="next">
+
+                        Suivant
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Les autres étapes seront ajoutées ensuite -->
+            <div class="form-step">
+
+                <h2>Adresse</h2>
+
+                <div class="input-box">
+                    <label>Département</label>
+                    <input type="text" id="departement">
+                </div>
+
+                <div class="input-box">
+                    <label>Commune</label>
+                    <input type="text" id="commune" value="Cotonou">
+                </div>
+
+                <div class="input-box">
+                    <label>Arrondissement</label>
+                    <select id="arrondissement">
+
+                        <option value="">
+
+                            Choisir
+
+                        </option>
+
+                        <option>1er Arrondissement</option>
+
+                        <option>2ème Arrondissement</option>
+
+                        <option>3ème Arrondissement</option>
+
+                        <option>4ème Arrondissement</option>
+
+                        <option>5ème Arrondissement</option>
+
+                        <option>6ème Arrondissement</option>
+
+                        <option>7ème Arrondissement</option>
+
+                        <option>8ème Arrondissement</option>
+
+                        <option>9ème Arrondissement</option>
+
+                        <option>10ème Arrondissement</option>
+
+                        <option>11ème Arrondissement</option>
+
+                        <option>12ème Arrondissement</option>
+
+                        <option>13ème Arrondissement</option>
+
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>Quartier</label>
+                    <select id="quartier">
+
+                        <option>
+
+                            Choisir un arrondissement
+
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label>Rue</label>
+                    <input type="text" id="rue">
+                </div>
+
+                <div class="buttons">
+
+                    <button type="button" class="prev">
+
+                        Précédent
+
+                    </button>
+
+                    <button type="button" class="next">
+
+                        Suivant
+
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="form-step">
+
+                <h2>Situation Sociale</h2>
+
+                <div class="input-box">
+                    <label>Situation matrimoniale</label>
+
+                    <select id="mariage">
+
+                        <option>Célibataire</option>
+
+                        <option>Marié(e)</option>
+
+                        <option>Divorcé(e)</option>
+
+                        <option>Veuf(ve)</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+                    <label>Profession</label>
+
+                    <input type="text" id="profession">
+                </div>
+
+                <div class="input-box">
+                    <label>Niveau d'étude</label>
+
+                    <input type="text" id="niveau">
+                </div>
+
+                <div class="buttons">
+
+                    <button type="button" class="prev">
+
+                        Précédent
+
+                    </button>
+
+                    <button type="button" class="next">
+
+                        Suivant
+
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="form-step">
+
+                <h2>Informations sur le logement</h2>
+
+                <div class="input-box">
+
+                    <label>Type d'habitation</label>
+
+                    <input type="text" id="habitation">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Nombre de pièces</label>
+
+                    <input type="number" id="piece">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Nombre d'habitants</label>
+
+                    <input type="number" id="habitants">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Eau potable</label>
+
+                    <select id="eau">
+
+                        <option>Oui</option>
+
+                        <option>Non</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Electricité</label>
+
+                    <select id="electricite">
+
+                        <option>Oui</option>
+
+                        <option>Non</option>
+
+                    </select>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button type="button" class="prev">
+
+                        Précédent
+
+                    </button>
+
+                    <button type="button" class="next">
+
+                        Suivant
+
+                    </button>
+
+                </div>
+
+            </div>
+            <div class="form-step">
+
+                <h2>Validation</h2>
+
+                <p>
+
+                    Cliquez sur le bouton ci-dessous pour enregistrer votre recensement.
+
+                </p>
+
+                <div class="buttons">
+
+                    <button type="button" class="prev">
+
+                        Précédent
+
+                    </button>
+
+                    <button type="submit" class="submit">
+
+                        Soumettre le formulaire
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/formulaire.js"></script>
+
+</body>
+
+</html>
